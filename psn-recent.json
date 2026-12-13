@@ -2,13 +2,13 @@
   "games": [
     {
       "img": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/1c8e3e304f0bad2d99ffed828ad460ebe5949608cb82a5dd.png",
-      "lastPlayedAt": "2026-12-13T07:10:17Z",
+      "lastPlayedAt": "2026-12-13T23:36:58Z",
       "minutesTotal": 3207,
       "name": "Grand Theft Auto VI",
       "source": "psn",
       "url": "https://store.playstation.com/en-us/concept/10000730"
     }
   ],
-  "generatedAt": "2026-12-13T07:10:39Z",
+  "generatedAt": "2026-12-13T23:42:56Z",
   "lastPlayed": null
 }
