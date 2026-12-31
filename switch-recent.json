@@ -1,5 +1,32 @@
 {
-  "games": [],
-  "generatedAt": "2026-11-25T08:03:37Z",
-  "lastPlayed": null
+  "games": [
+    {
+      "img": "https://atum-img-lp1.cdn.nintendo.net/i/c/fc42ba7962f44af4b258f8e8d9c79780_256",
+      "lastPlayedAt": "2026-12-29T12:00:00-08:00",
+      "lifetimeMinutes": 2368,
+      "minutesTotal": 1970,
+      "name": "MLB\u00ae The Show\u2122 26",
+      "source": "switch",
+      "url": "https://ec.nintendo.com/apps/0100aa7024094000/US?lang=en-US"
+    },
+    {
+      "img": "https://atum-img-lp1.cdn.nintendo.net/i/c/8370d21b53714b9ba6177ed62f251a4b_256",
+      "lastPlayedAt": "2026-12-28T12:00:00-08:00",
+      "lifetimeMinutes": 466,
+      "minutesTotal": 438,
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "source": "switch",
+      "url": "https://ec.nintendo.com/apps/0400486024dec000/US?lang=en-US"
+    }
+  ],
+  "generatedAt": "2026-12-31T20:21:52Z",
+  "lastPlayed": {
+    "img": "https://atum-img-lp1.cdn.nintendo.net/i/c/fc42ba7962f44af4b258f8e8d9c79780_256",
+    "lastPlayedAt": "2026-12-29T12:00:00-08:00",
+    "lifetimeMinutes": 2368,
+    "minutesTotal": 1970,
+    "name": "MLB\u00ae The Show\u2122 26",
+    "source": "switch",
+    "url": "https://ec.nintendo.com/apps/0100aa7024094000/US?lang=en-US"
+  }
 }
